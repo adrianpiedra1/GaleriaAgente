@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a407a"/>
+      <stop offset="55%" stop-color="#d66853"/>
+      <stop offset="100%" stop-color="#f9b572"/>
+    </linearGradient>
+    <linearGradient id="sea9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97757"/>
+      <stop offset="50%" stop-color="#28587b"/>
+      <stop offset="100%" stop-color="#17344c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#sky9)"/>
+  <circle cx="240" cy="240" r="46" fill="#ffe699"/>
+  <rect y="310" width="800" height="190" fill="url(#sea9)"/>
+  <rect x="430" y="210" width="80" height="100" fill="#f4d35e"/>
+  <polygon points="422,210 470,175 518,210" fill="#c14953"/>
+  <rect x="520" y="225" width="75" height="85" fill="#ee964b"/>
+  <polygon points="512,225 557,192 602,225" fill="#2b2d42"/>
+  <rect x="605" y="200" width="85" height="110" fill="#f9f7f3"/>
+  <polygon points="597,200 647,165 697,200" fill="#e07a5f"/>
+  <rect x="0" y="340" width="490" height="14" fill="#593a27"/>
+  <rect x="80" y="354" width="12" height="55" fill="#422a1c"/>
+  <rect x="260" y="354" width="12" height="55" fill="#422a1c"/>
+  <rect x="430" y="354" width="12" height="55" fill="#422a1c"/>
+  <polygon points="150,385 260,385 245,415 165,415" fill="#ffffff"/>
+  <line x1="205" y1="385" x2="205" y2="300" stroke="#3d2b1f" stroke-width="4"/>
+  <polygon points="207,305 245,368 207,368" fill="#ffe8d6"/>
+</svg>

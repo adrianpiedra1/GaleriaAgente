@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="mist4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe0dc"/>
+      <stop offset="60%" stop-color="#e8f1ef"/>
+      <stop offset="100%" stop-color="#a2bcb5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#mist4)"/>
+  <circle cx="620" cy="110" r="45" fill="#ffffff" opacity="0.65"/>
+  <g fill="#7fa198" opacity="0.55">
+    <polygon points="80,380 130,190 180,380"/><polygon points="180,380 240,160 300,380"/>
+    <polygon points="340,380 395,180 450,380"/><polygon points="500,380 560,150 620,380"/>
+    <polygon points="620,380 680,200 740,380"/>
+  </g>
+  <rect x="0" y="340" width="800" height="160" fill="#d9e7e4" opacity="0.5"/>
+  <g fill="#426b61">
+    <polygon points="30,440 90,210 150,440"/><polygon points="140,440 205,195 270,440"/>
+    <polygon points="270,440 335,230 400,440"/><polygon points="410,440 475,205 540,440"/>
+    <polygon points="540,440 610,185 680,440"/><polygon points="665,440 730,220 795,440"/>
+  </g>
+  <g fill="#1e3d36">
+    <polygon points="0,500 65,270 130,500"/><polygon points="180,500 250,255 320,500"/>
+    <polygon points="360,500 425,280 490,500"/><polygon points="520,500 590,260 660,500"/>
+    <polygon points="680,500 745,285 810,500"/>
+  </g>
+</svg>

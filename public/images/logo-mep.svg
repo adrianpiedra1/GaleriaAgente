@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="MEP - Ministerio de Educación Pública | Costa Rica">
+  <rect width="260" height="64" rx="8" fill="#ffffff"/>
+  <path d="M28 8 L46 15 V30 C46 41.5 38.2 49.2 28 52.5 C17.8 49.2 10 41.5 10 30 V15 Z" fill="#002F6C"/>
+  <path d="M12.5 26 H43.5 V29.5 H12.5 Z" fill="#ffffff"/>
+  <path d="M12.5 29.5 H43.5 V34.5 H12.5 Z" fill="#CE1126"/>
+  <path d="M12.5 34.5 H43.5 V38 H12.5 Z" fill="#ffffff"/>
+  <path d="M20 18 H36 L28 23.5 Z" fill="#0072CE"/>
+  <text x="58" y="31" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="22" font-weight="800" fill="#002F6C" letter-spacing="1">MEP</text>
+  <text x="58" y="47" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0072CE">Ministerio de Educación Pública | Costa Rica</text>
+</svg>

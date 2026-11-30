@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4e89"/>
+      <stop offset="100%" stop-color="#9ad1ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky10)"/>
+  <ellipse cx="180" cy="110" rx="75" ry="22" fill="#ffffff" opacity="0.8"/>
+  <ellipse cx="620" cy="90" rx="90" ry="25" fill="#ffffff" opacity="0.75"/>
+  <polygon points="0,420 170,150 320,330 460,110 640,300 800,180 800,500 0,500" fill="#6b85a1"/>
+  <polygon points="460,110 565,220 500,205 460,255 415,205 365,225" fill="#ffffff"/>
+  <polygon points="170,150 245,235 200,220 170,255 135,215 100,235" fill="#f7fbff"/>
+  <polygon points="0,460 220,275 420,420 610,250 800,400 800,500 0,500" fill="#46607a"/>
+  <polygon points="610,250 695,320 640,310 610,340 570,310 535,325" fill="#ffffff"/>
+  <polygon points="220,275 290,335 245,325 220,350 180,325 150,340" fill="#ffffff"/>
+</svg>

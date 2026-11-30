@@ -1,0 +1,74 @@
+[
+  {
+    "path": "/images/imagen-01.svg",
+    "imageName": "Amanecer en los Andes",
+    "alt": "Ilustración de cumbres montañosas iluminadas por un sol naciente entre tonos dorados y violetas",
+    "tags": ["naturaleza", "paisaje", "montaña"]
+  },
+  {
+    "path": "/images/imagen-02.svg",
+    "imageName": "Faro de la Costa Atlántica",
+    "alt": "Faro blanco y rojo sobre un acantilado proyectando un haz de luz sobre olas azules",
+    "tags": ["mar", "paisaje", "arquitectura"]
+  },
+  {
+    "path": "/images/imagen-03.svg",
+    "imageName": "Nebulosa del Cisne",
+    "alt": "Nube cósmica brillante en tonos magenta, cian y púrpura rodeada de estrellas distantes",
+    "tags": ["espacio", "astronomia"]
+  },
+  {
+    "path": "/images/imagen-04.svg",
+    "imageName": "Bosque de Pinos en Niebla",
+    "alt": "Siluetas escalonadas de pinos altos envueltos en una suave neblina matutina",
+    "tags": ["naturaleza", "bosque"]
+  },
+  {
+    "path": "/images/imagen-05.svg",
+    "imageName": "Horizonte Metropolitano Nocturno",
+    "alt": "Rascacielos iluminados reflejándose sobre un río tranquilo bajo un cielo nocturno azul",
+    "tags": ["urbano", "arquitectura", "noche"]
+  },
+  {
+    "path": "/images/imagen-06.svg",
+    "imageName": "Lago Glacial Esmeralda",
+    "alt": "Lago cristalino de color turquesa rodeado de picos escarpados y vegetación alpina",
+    "tags": ["naturaleza", "paisaje", "agua"]
+  },
+  {
+    "path": "/images/imagen-07.svg",
+    "imageName": "Desierto bajo la Vía Láctea",
+    "alt": "Dunas doradas y formaciones rocosas bajo un cielo estrellado con una franja galáctica",
+    "tags": ["astronomia", "noche", "paisaje"]
+  },
+  {
+    "path": "/images/imagen-08.svg",
+    "imageName": "Invernadero Botánico",
+    "alt": "Cúpula de cristal y acero con palmeras y helechos tropicales en su interior",
+    "tags": ["botanica", "arquitectura", "naturaleza"]
+  },
+  {
+    "path": "/images/imagen-09.svg",
+    "imageName": "Puerto Pesquero al Atardecer",
+    "alt": "Botes anclados junto a un muelle de madera frente a casas coloridas bajo cielo cálido",
+    "tags": ["mar", "urbano", "agua"]
+  },
+  {
+    "path": "/images/imagen-10.svg",
+    "imageName": "Cordillera Nevada",
+    "alt": "Altas montañas cubiertas de nieve perpetua bajo un cielo azul intenso de invierno",
+    "tags": ["montaña", "paisaje"]
+  },
+  {
+    "path": "/images/imagen-11.svg",
+    "imageName": "Jardín de Cerezos en Primavera",
+    "alt": "Ramas florecidas con pétalos rosados sobre un sendero sereno y un puente de madera",
+    "tags": ["botanica", "naturaleza"]
+  },
+  {
+    "path": "/images/imagen-12.svg",
+    "imageName": "Estación Orbital en Órbita Baja",
+    "alt": "Estación espacial con paneles solares dorados orbitando sobre la curvatura azul de la Tierra",
+    "tags": ["espacio", "astronomia", "tecnologia"]
+  }
+]

@@ -1,0 +1,138 @@
+:root {
+  --mep-blue: #003366;
+  --mep-blue-dark: #002F6C;
+  --mep-red: #CE1126;
+  --mep-red-dark: #C8102E;
+  --mep-light-blue: #0072CE;
+  --mep-bg: #F4F6F9;
+  --mep-card-bg: #FFFFFF;
+  --mep-border: #DCE1E7;
+  --mep-text: #1F2937;
+  --mep-muted: #4B5563;
+  --mep-radius: 6px;
+
+  --bs-primary: #003366;
+  --bs-primary-rgb: 0, 51, 102;
+  --bs-body-bg: #F4F6F9;
+  --bs-body-color: #1F2937;
+  --bs-border-radius: 6px;
+  --bs-font-sans-serif: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  background-color: var(--mep-bg);
+  color: var(--mep-text);
+  font-family: var(--bs-font-sans-serif);
+}
+
+/* Encabezado institucional MEP */
+.mep-header {
+  background-color: var(--mep-blue);
+  color: #ffffff;
+  border-bottom: 4px solid var(--mep-red);
+  box-shadow: 0 2px 8px rgba(0, 47, 108, 0.14);
+}
+
+.mep-tricolor-bar {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--mep-blue-dark) 0%,
+    var(--mep-blue-dark) 33%,
+    #ffffff 33%,
+    #ffffff 48%,
+    var(--mep-red) 48%,
+    var(--mep-red) 72%,
+    #ffffff 72%,
+    #ffffff 85%,
+    var(--mep-light-blue) 85%,
+    var(--mep-light-blue) 100%
+  );
+}
+
+.mep-logo {
+  height: 52px;
+  width: auto;
+  border-radius: var(--mep-radius);
+  flex-shrink: 0;
+}
+
+.mep-counter-badge {
+  background-color: var(--mep-light-blue);
+  color: #ffffff;
+  border-radius: var(--mep-radius);
+  font-weight: 600;
+}
+
+/* Panel de filtros y tarjetas */
+.mep-filter-panel {
+  background-color: var(--mep-card-bg);
+  border: 1px solid var(--mep-border);
+  border-radius: var(--mep-radius);
+}
+
+.mep-card {
+  background-color: var(--mep-card-bg);
+  border: 1px solid var(--mep-border);
+  border-radius: var(--mep-radius);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  overflow: hidden;
+}
+
+.mep-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--mep-light-blue);
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 51, 102, 0.12) !important;
+}
+
+.mep-tag-badge {
+  background-color: rgba(0, 114, 206, 0.1);
+  color: var(--mep-blue-dark);
+  border: 1px solid rgba(0, 114, 206, 0.28);
+  border-radius: var(--mep-radius);
+  font-weight: 500;
+}
+
+/* Botones institucionales */
+.btn-primary {
+  background-color: var(--mep-blue);
+  border-color: var(--mep-blue);
+  border-radius: var(--mep-radius);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: var(--mep-blue-dark);
+  border-color: var(--mep-blue-dark);
+}
+
+.btn-outline-secondary {
+  border-color: var(--mep-border);
+  color: var(--mep-text);
+  border-radius: var(--mep-radius);
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-secondary:focus-visible {
+  background-color: var(--mep-light-blue);
+  border-color: var(--mep-light-blue);
+  color: #ffffff;
+}
+
+.form-control,
+.input-group-text {
+  border-color: var(--mep-border);
+  border-radius: var(--mep-radius);
+}
+
+.form-control:focus {
+  border-color: var(--mep-light-blue);
+  box-shadow: 0 0 0 0.2rem rgba(0, 114, 206, 0.2);
+}
+
+/* Pie de página institucional */
+.mep-footer {
+  background-color: var(--mep-blue-dark);
+  color: #ffffff;
+  border-top: 3px solid var(--mep-red);
+}
